@@ -254,6 +254,13 @@
     "derivedProducts": [{ "id": "rain-radar" }]
   },
   {
+    "id": "mrr-2",
+    "type": "rain-radar",
+    "humanReadableName": "METEK MRR-2",
+    "shortName": "METEK MRR-2",
+    "derivedProducts": []
+  },
+  {
     "id": "pluvio",
     "type": "rain-gauge",
     "humanReadableName": "OTT Pluvio² rain gauge",
